@@ -1,7 +1,5 @@
 name: Hello CI/CD
-
 on: [push]
-
 jobs:
   run-hello:
     runs-on: ubuntu-latest
